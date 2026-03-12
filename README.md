@@ -1,4 +1,4 @@
-# computerization
+# Task manager
 
 a desktop task manager that reads and updates tasks from a google sheet and can send completion emails. built with electron + next.js.
 
