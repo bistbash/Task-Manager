@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* hide scrollbar across the app */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* optional: prevent scrolling entirely */
+body {
+  overflow: hidden;
+}
+
+@media print {
+  body {
+    overflow: visible;
+  }
+
+  /* hide interactive controls when printing */
+  button,
+  input,
+  textarea {
+    visibility: hidden;
+  }
+
+  /* keep table content and text visible */
+  table,
+  table *,
+  main,
+  main * {
+    visibility: visible;
+  }
+
+  /* full width for main content when printing */
+  main {
+    position: static;
+    width: 100%;
+  }
+
+  /* hide overlays (modals, toasts, spinners) when printing */
+  .fixed,
+  .animate-fadeIn {
+    display: none !important;
+  }
+}

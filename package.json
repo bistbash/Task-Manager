@@ -1,0 +1,55 @@
+{
+  "name": "computerization",
+  "version": "1.0.0",
+  "description": "desktop task manager backed by google sheets with email notifications",
+  "main": "main.js",
+  "scripts": {
+    "dev": "concurrently \"next dev\" \"electron .\"",
+    "build": "next build",
+    "start": "npm run build && npx electron .",
+    "electron-build": "npx electron-builder"
+  },
+  "build": {
+    "appId": "com.yourdomain.computerization",
+    "productName": "Computerization",
+    "files": [
+      "main.js",
+      ".next/**",
+      "node_modules/next/**",
+      "node_modules/react/**",
+      "node_modules/react-dom/**",
+      "public/**",
+      "package.json",
+      "preload.js",
+      "keys/service-account.json",
+      ".env",
+      "pages/**"
+    ],
+    "asar": false,
+    "npmRebuild": false,
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icons/icon.ico"
+    }
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^9.2.1",
+    "get-port": "^7.1.0",
+    "googleapis": "^159.0.0",
+    "next": "^15.5.2",
+    "nodemailer": "^7.0.6",
+    "postcss": "^8.5.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tailwindcss": "^3.3.2",
+    "wait-on": "^8.0.4"
+  },
+  "devDependencies": {
+    "electron": "38.0.0",
+    "electron-builder": "^26.0.12"
+  }
+}

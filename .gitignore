@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# electron build
+dist/
+
+# secrets and env (do not commit)
+.env
+.env.local
+.env.*.local
+keys/
+*.pem
+
+# logs
+*.log
+npm-debug.log*
+
+# os and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
